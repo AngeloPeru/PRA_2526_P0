@@ -6,6 +6,7 @@ BrazoRobotico::BrazoRobotico(){
 	y = 0.0;
 	z = 0.0;
 	Sujeto = false;
+}
 double BrazoRobotico::getx(){
 	return x;
 }
@@ -28,4 +29,4 @@ void BrazoRobotico::mover(double x,double y,double z){
 	this -> x = x;
 	this -> y = y;
 	this -> z = z;
-int main(){return 0;}
+}

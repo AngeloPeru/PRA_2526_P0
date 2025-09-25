@@ -1,6 +1,6 @@
 #include <iostream>
 
-class BrazoRobotico {
+class BrazoRobotico{
 	private:
 		double x,y,z;
 	       	bool Sujeto;
@@ -12,6 +12,6 @@ class BrazoRobotico {
 		bool getSujeto();
 		void coger();
 		void dejar();
-		double mover(double,double,double);
+		void mover(double,double,double);
 
-
+};
